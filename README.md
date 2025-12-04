@@ -33,6 +33,4 @@ This project demonstrates hosting a static website on **AWS S3**. The website is
       "Resource": "arn:aws:s3:::cv-harithas/*"
     }
   ]
-}# resume-aws-s3
-# resume-aws-s3
-# resume-aws-s3
+}
